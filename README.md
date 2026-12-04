@@ -69,13 +69,8 @@ I also lead AAU's **Software Engineering Club** as president, where we run works
 
 ## Featured work
 
-**[AI-Powered Bug Tracking System](https://github.com/TheWastedArab/UpdatedCapstone2)** &nbsp;`Python` `PostgreSQL` `scikit-learn`<br>
-My capstone project, built solo from my own idea. It uses machine learning to triage incoming bug reports: classifying severity, flagging duplicates and suggesting which developer should take each one. The design and research phase lives in [AI-Bugtracking-System](https://github.com/TheWastedArab/AI-Bugtracking-System).
+**[AI-Powered Bug Tracking System](https://github.com/TheWastedArab/AI-Powered-Bug-Tracking-System)** &nbsp;`Python` `FastAPI` `PostgreSQL` `scikit-learn`<br>
+My capstone project, built solo from my own idea. A VS Code extension backed by a FastAPI service that uses machine learning to triage incoming bug reports: classifying severity, flagging duplicates and suggesting which developer should take each one.
 
 **[Portfolio](https://github.com/TheWastedArab/Portfolio)** &nbsp;`Astro` `TypeScript` `Netlify`<br>
 My personal portfolio site, built with Astro and deployed automatically to Netlify on every push.
-
-**[Python Projects](https://github.com/TheWastedArab/Python-Projects)** &nbsp;`Python`<br>
-A collection of smaller Python projects and experiments.
-
-<br>
