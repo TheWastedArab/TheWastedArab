@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mohammed AlOthmanli
+# Mohammed Naser Othman AlOthmanli
 
 **Software Engineer &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; Al Ain, UAE**
 
