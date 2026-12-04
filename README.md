@@ -79,7 +79,3 @@ My personal portfolio site, built with Astro and deployed automatically to Netli
 A collection of smaller Python projects and experiments.
 
 <br>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheWastedArab&layout=compact&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e" alt="Top languages" />
-</div>
