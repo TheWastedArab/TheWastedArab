@@ -12,7 +12,7 @@
 
 <br>
 
-I'm a final-year Software Engineering student at **Al Ain University** and a freelance developer and data analyst since 2023. I build full-stack web apps and Android apps for clients, and I turn raw data into Power BI and Tableau dashboards that people actually use.
+I'm a Software Engineering graduate from **Al Ain University** and a freelance developer and data analyst since 2023. I build full-stack web apps and Android apps for clients, and I turn raw data into Power BI and Tableau dashboards that people actually use.
 
 I also lead AAU's **Software Engineering Club** as president, where we run workshops and hackathons and build prototypes with student teams.
 
